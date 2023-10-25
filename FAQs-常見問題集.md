@@ -13,3 +13,13 @@
 1. 為什麼有些按鍵用起來跟「微軟新注音」不一樣？
 
     樸實注音鍵盤不是模仿「微軟新注音」，而是實作「[新酷音輸入法](https://chewing.im/)」，兩者在按鍵組合上原本就有些不同。
+
+# 軟體下載
+
+1. 為什麼 F-Droid 那邊比 Google Play 上架慢好多天？
+
+    F-Droid 是由他們的 build server 從 source code 建構出 APK，Google Play 是由開發者直接上傳 APK，兩者所耗資源差異甚鉅。
+
+2. GitHub 裡面放的 *.asc 是做什麼用的？
+
+    執行 `gpg --verify app-release.apk.asc` 驗證你下載的 APK 確實是我包的。
