@@ -6,3 +6,7 @@
 * 如果您修改了 libchewing 且您的修改具有通用性、可跨平台，請考慮回饋給 libchewing upstream。
 * 如果您提交的修改的程式碼風格（包括但不限於 Kotlin, C, C++, Rust）與我這份 repository 裡的有異（我偏好囉唆、明示、命名時不縮寫），我可能會進一步修改為一致的風格，也可能會直接謝絕您提交的修改。
 * 就算我拒絕了您提交的修改，不代表您的付出是徒勞。
+
+# Development Platforms
+
+# Build walkthrough
