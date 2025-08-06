@@ -9,4 +9,4 @@
 
 # Development Platforms
 
-# Build walkthrough
+# Build instructions
